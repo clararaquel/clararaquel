@@ -16,22 +16,25 @@ Meu olhar para o design é guiado pela atenção aos detalhes, consistência vis
 
 ### 🛠️ Tools & Technologies
 
-**Design**
-![Figma](https://img.shields.io/badge/Figma-0D1117?style=flat-square&logo=figma&logoColor=white)
+  <p align="left">
+    <img height="35" src="https://skillicons.dev/icons?i=figma,html,css&theme=dark" />
+  </p>
 
-**Development & Version Control**
-![GitHub](https://img.shields.io/badge/GitHub-0D1117?style=flat-square&logo=github&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-0D1117?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-0D1117?style=flat-square&logo=css3&logoColor=white)
 
 ### 📂 Selected Projects
 
 Aqui compartilho projetos de design digital, estudos de interface e soluções desenvolvidas com foco em experiência, funcionalidade e consistência visual.
 
-### 📬 Connect
+<h3>🤝 Connect with me</h3>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0D1117?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/clararaquel/)
-[![GitHub](https://img.shields.io/badge/GitHub-0D1117?style=flat-square&logo=github&logoColor=white)](https://github.com/clararaquel)
+<p align="left">
+  <a href="https://www.linkedin.com/in/clararaquel/" target="_blank">
+    <img height="35" src="https://skillicons.dev/icons?i=linkedin&theme=dark" alt="LinkedIn"/>
+  </a>
+  <a href="https://github.com/clararaquel" target="_blank">
+    <img height="35" src="https://skillicons.dev/icons?i=github&theme=dark" alt="GitHub"/>
+  </a>
+</p>
 
 ---
 
